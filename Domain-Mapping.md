@@ -2,13 +2,13 @@
 
 ```json
 domain_map = {
-    'medicine': 'healthcare',
-    'computer': 'technology',
-    'spaceflight': 'technology',
-    'biology': 'healthcare',
-    'automotive': 'technology',
-    'internet': 'technology',
-    'engineering': 'technology'
+    "medicine": "healthcare",
+    "computer": "technology",
+    "spaceflight": "technology",
+    "biology": "healthcare",
+    "automotive": "technology",
+    "internet": "technology",
+    "engineering": "technology"
 }
 ```
 The other source domains were mapped to the `other` classification domain.
@@ -17,8 +17,8 @@ The other source domains were mapped to the `other` classification domain.
 
 ```json
 domain_map = {
-    'Health': 'healthcare',
-    'Computers & Internet': 'technology'
+    "Health": "healthcare",
+    "Computers & Internet": "technology"
 }
 ```
 
