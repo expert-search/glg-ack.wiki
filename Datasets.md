@@ -4,7 +4,7 @@
     - 44,337 training examples
     - 6,763 test examples
 - Testing:
-  - Yahoo Answers QA
-    - 21 domains (again mapped to 3)
+  - [Yahoo Answers QA](https://huggingface.co/datasets/viewer/?dataset=yahoo_answers_qa)
+    - 21 domains (mapped to 3)
     - 33,928 test cases
     - Serves as out-of-distribution test data 
