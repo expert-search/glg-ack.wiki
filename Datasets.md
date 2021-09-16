@@ -1,0 +1,10 @@
+- Training & Testing:
+  - GrailQA
+    - 76 domains (mapped to 3 for our model)
+    - 44,337 training examples
+    - 6,763 test examples
+- Testing:
+  - Yahoo Answers QA
+    - 21 domains (again mapped to 3)
+    - 33,928 test cases
+    - Serves as out-of-distribution test data 
